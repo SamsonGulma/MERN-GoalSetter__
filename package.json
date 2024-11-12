@@ -4,7 +4,7 @@
   "description": "Goal Setter app",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon back-parts/server.js"
+    "dev": "node init && nodemon back-parts/server.js"
   },
   "type": "commonjs",
   "keywords": [],
